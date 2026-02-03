@@ -8,7 +8,7 @@ authors = ["doinkythederp <doinkythederp@icloud.com>"]
 
 [dependencies]
 async-stream = "0.3"
-bytes = "1.6"
+bytes = "1.11"
 derive_more = { version = "1", features = [
     "display",
     "as_ref",
